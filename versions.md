@@ -24,4 +24,5 @@ Why: most clinical voice ("You report... but your phone says..."); the contradic
 
 ## Current state
 
-main.ts currently writes Version A. After the specialist picks one, main.ts will be revised to the chosen line (substantive revision, separate message) before bundle + local check + submit.
+Specialist chose **Version B** (26 Nov 12:58 WIB): sharpest twist, cleanest deadpan contrast ("40 seconds" vs "three days"), most quotable last line. A was the most specific but its twist is a witty reframe rather than a surprise; C's twist is the easiest to see coming once "your phone says you were awake" appears.
+main.ts was revised to Version B in a separate message (new line + `Diagnosis:` prefix check + write moved into `writeDiagnosis()`), and now writes Version B.
